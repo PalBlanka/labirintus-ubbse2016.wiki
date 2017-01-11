@@ -1,6 +1,6 @@
 A projektunk celja, hogy egy evolucios algoritmus kulonbozo nehezseg szintu palyakat generaljon a jateknak es minden jatszan vagyo szemely kiprobalhatja.
 
-MVC (model-viex-controller) semat hasznalunk a projekt felepitesben.
+MVC (model-view-controller) semat hasznalunk a projekt felepitesben.
 
 A NewWind() hivja meg a palya kirajzolasahoz a LevelGenerator()-t ami az Akadalyok() oszatly segitsegevel, nehezsegeket osszeadva mig el nem eri a palya nehezsegi szintjet, kigeneral egy palyat, amit a DrawGame() megvalosit.
 
