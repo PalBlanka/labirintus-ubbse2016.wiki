@@ -1,6 +1,6 @@
 A projektunk celja, hogy egy evolucios algoritmus kulonbozo nehezseg szintu palyakat generaljon a jateknak es minden jatszan vagyo szemely kiprobalhatja.
 
-Van egy adatbazisunk, egy szerver es egy webkliens: three-tier kapcsolatunk van.
+Van egy adatbazisunk, egy szerver es egy kliens: three-tier kapcsolatunk van.
 
 Projekttel kapcsolatos fontos dontesek, amit meghoztunk:
 -online platformon lesz vagy sem (nem)
